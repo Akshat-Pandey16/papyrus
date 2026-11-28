@@ -11,7 +11,7 @@
 
 - JSON wire format is `snake_case`. The frontend converts to `camelCase` at the API boundary in `apps/web/src/lib/api/`.
 - Pagination is cursor-based: list endpoints return `{ items, next_cursor }`. `limit` is capped server-side.
-- Errors use a single error envelope.
+- Errors use the single envelope documented in the [engineering guide](engineering-guide.md#errors).
 - Request IDs propagate via `X-Request-ID` (echoed back on every response and in error envelopes).
 
 ## Authentication

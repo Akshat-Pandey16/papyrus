@@ -6,4 +6,4 @@
 /apps/api/src/papyrus_api/core/security.py    @papyrus/security
 /infra/                                        @papyrus/platform
 /.github/                                      @papyrus/platform
-
+/docs/engineering-guide.md                     @papyrus/maintainers

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in Papyrus.
+Thanks for your interest in Papyrus. Read the [engineering guide](engineering-guide.md) first. It is the source of truth for architecture, conventions, and code style.
 
 ## Workflow
 
@@ -21,6 +21,6 @@ In order:
 
 ## Code review
 
-- Reviewers check correctness, security, and conformance to the project conventions.
+- Reviewers check correctness, security, and conformance to the [engineering guide](engineering-guide.md).
 - Lint, typecheck, and tests must be green before merge.
 - Migrations are reviewed line by line — no exceptions.
